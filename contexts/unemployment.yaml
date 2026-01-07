@@ -1,0 +1,22 @@
+id: unemployment_rate
+title: Unemployment Rate (U-3)
+
+dataset:
+  file: data/raw/UNRATE.csv
+  date_column: DATE
+  value_column: UNRATE
+  frequency: monthly
+
+description:
+  summary: >
+    Percentage of the labor force that is unemployed and actively seeking work.
+    Used as a high-level indicator of labor market slack.
+
+contextual_notes:
+  - Does not capture underemployment
+  - Sensitive to labor force participation changes
+
+metrics:
+  - name: rolling_average
+    type: mean
+    window: 3

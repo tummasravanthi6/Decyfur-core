@@ -1,0 +1,12 @@
+data_source:
+  name: fred_cpi
+  url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL
+  units: index_1982_84_equals_100
+
+paths:
+  raw: data/raw/fred_cpi.csv
+  processed: data/processed/normalized.csv
+  derived: data/derived/context_metrics.csv
+
+metrics:
+  rolling_window: 12

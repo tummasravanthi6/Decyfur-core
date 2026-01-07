@@ -1,22 +1,15 @@
-id: inflation_cpi
-title: Consumer Price Inflation (CPI)
-
-dataset:
-  file: data/raw/fred_cpi.csv
-  date_column: DATE
-  value_column: CPIAUCSL
-  frequency: monthly
-
-description:
-  summary: >
-    Measures changes in the price level of a fixed basket of consumer goods
-    and services. Commonly used as a proxy for inflation pressure.
-
-contextual_notes:
-  - Reflects consumer-facing inflation, not asset prices
-  - Subject to base effects and seasonal adjustment assumptions
+context_id: inflation
+source: fred
+dataset_file: data/raw/fred_cpi.csv
+date_column: DATE
+value_column: CPIAUCSL
+frequency: monthly
 
 metrics:
-  - name: year_over_year_change
-    type: pct_change
-    window: 12
+  - rolling_mean
+  - rolling_std
+  - deviation_from_median
+
+known_limitations:
+  - Subject to revisions by data provider
+  - Seasonal adjustment assumptions may change

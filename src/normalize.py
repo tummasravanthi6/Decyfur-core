@@ -1,50 +1,27 @@
 import pandas as pd
 from pathlib import Path
-import yaml
 
-BASE_DIR = Path(__file__).resolve().parents[1]
+# Load aligned data
+df = pd.read_csv(
+    "data/derived/aligned/inflation_unemployment_aligned.csv",
+    parse_dates=["date"]
+)
 
-def main():
-    # Load config
-    with open(BASE_DIR / "config.yaml", "r") as f:
-        config = yaml.safe_load(f)
+# Z-score normalization
+df["inflation_z"] = (
+    df["value_inflation"] - df["value_inflation"].mean()
+) / df["value_inflation"].std()
 
-    raw_path = BASE_DIR / config["paths"]["raw"]
-    processed_path = BASE_DIR / config["paths"]["processed"]
+df["unemployment_z"] = (
+    df["value_unemployment"] - df["value_unemployment"].mean()
+) / df["value_unemployment"].std()
 
-    # Read raw CSV
-    df = pd.read_csv(raw_path)
+# Output path
+OUTPUT_DIR = Path("data/derived/comparison_ready")
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Lowercase column names
-    df.columns = [c.lower() for c in df.columns]
+output_path = OUTPUT_DIR / "inflation_unemployment_normalized.csv"
+df.to_csv(output_path, index=False)
 
-    # Explicit schema mapping for FRED CPI
-    if "observation_date" not in df.columns:
-        raise ValueError(f"Expected 'observation_date'. Found: {list(df.columns)}")
-
-    if "cpiaucsl" not in df.columns:
-        raise ValueError(f"Expected 'cpiaucsl'. Found: {list(df.columns)}")
-
-    # Rename to internal schema
-    df = df.rename(columns={
-        "observation_date": "date",
-        "cpiaucsl": "value"
-    })
-
-    # Type enforcement (no filling, no dropping)
-    df["date"] = pd.to_datetime(df["date"], errors="coerce")
-    df["value"] = pd.to_numeric(df["value"], errors="coerce")
-
-    # Sort by time
-    df = df.sort_values("date")
-
-    # Ensure output directory exists
-    processed_path.parent.mkdir(parents=True, exist_ok=True)
-
-    # Write normalized data
-    df.to_csv(processed_path, index=False)
-
-    print(f"Normalized data saved to {processed_path}")
-
-if __name__ == "__main__":
-    main()
+print("Normalized dataset saved")
+print(f"Output → {output_path}")

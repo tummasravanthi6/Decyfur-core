@@ -1,0 +1,5 @@
+- event_id: sample_event_1
+  event_date: "2022-03-16"
+  description: "Sample policy event"
+  context_ids:
+    - inflation

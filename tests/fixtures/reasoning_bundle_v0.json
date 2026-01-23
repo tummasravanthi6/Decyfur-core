@@ -1,0 +1,26 @@
+{
+  "bundle_id": "bundle_2026-01-13",
+  "as_of_date": "2026-01-13",
+
+  "event": {
+    "event_id": "event_2026_01_13",
+    "event_date": "2026-01-13",
+    "description": "Macro event causing belief stress"
+  },
+
+  "contexts": [
+    {
+      "context_id": "inflation",
+      "snapshot_file": "contexts/inflation_context.csv"
+    }
+  ],
+
+  "divergence": {
+    "file": "divergence"
+  },
+
+  "belief_stress": {
+    "file": "belief_stress"
+  }
+}
+

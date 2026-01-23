@@ -1,0 +1,26 @@
+{
+  "belief_id": "",
+  "as_of_date": "",
+  "contexts_evaluated": [],
+
+  "stress_components": [
+    {
+      "component": "",
+      "source_context": "",
+      "metric": "",
+      "current_value": 0,
+      "historical_percentile": 0,
+      "window_active": false
+    }
+  ],
+
+  "aggregation_summary": {
+    "active_stress_count": 0,
+    "max_percentile": 0,
+    "mean_percentile": 0
+  },
+
+  "stress_tier": "",
+
+  "limitations": []
+}

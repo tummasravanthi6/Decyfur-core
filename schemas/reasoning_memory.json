@@ -1,0 +1,24 @@
+{
+  "memory_id": "",
+  "as_of_date": "",
+  "event_id": "",
+  "version": "v0.1",
+
+  "contexts_used": [],
+
+  "belief_state": {
+    "summary": "",
+    "confidence_level": ""
+  },
+
+  "stress_indicators": {
+    "overall_level": "",
+    "components": []
+  },
+
+  "assumptions": [],
+
+  "artifacts": [],
+
+  "notes": ""
+}

@@ -1,0 +1,66 @@
+{
+  "contract_name": "DECYFUR_DATA_CONTRACT_v0",
+  "version": "v0.1.0",
+  "frozen_at": "2026-01-19",
+  "applies_to": "All datasets produced or consumed by Decyfur v0",
+  "required_fields": {
+    "entity_id": {
+      "type": "string",
+      "description": "Stable identifier such as event_id, market_id, or context_id",
+      "required": true
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "ISO-8601 UTC",
+      "description": "Primary time reference for the observation",
+      "required": true
+    },
+    "value": {
+      "type": ["number", "string"],
+      "description": "Observed value; numeric or categorical but explicitly typed",
+      "required": true
+    },
+    "source": {
+      "type": "string",
+      "description": "Upstream data origin",
+      "required": true
+    },
+    "revision_id": {
+      "type": ["integer", "string"],
+      "description": "Version or hash identifying upstream revisions",
+      "required": false
+    }
+  },
+  "timestamps": {
+    "event_time": {
+      "required_for": ["event_aligned_data"],
+      "description": "Canonical event anchor timestamp"
+    },
+    "observation_time": {
+      "required_for": ["time_series_data"],
+      "description": "When the value was observed or recorded"
+    }
+  },
+  "allowed_missing_values": {
+    "revision_id": "Allowed only if upstream source guarantees immutability",
+    "value": "Allowed only if explicitly flagged as missing"
+  },
+  "update_expectations": {
+    "context_data": "Daily or slower",
+    "event_data": "Immutable once finalized",
+    "derived_artifacts": "Recomputed only on explicit version bump"
+  },
+  "invariants": [
+    "No forward-looking data relative to timestamp",
+    "No silent overwrites of historical data",
+    "All derived data must be reproducible from declared inputs",
+    "Raw inputs must be preserved or reconstructible",
+    "Timezones must never be ambiguous"
+  ],
+  "explicit_non_goals": [
+    "Prediction",
+    "Forecasting",
+    "Optimization",
+    "Actionable recommendations"
+  ]
+}

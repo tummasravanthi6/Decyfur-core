@@ -1,0 +1,27 @@
+{
+  "bundle_id": "",
+  "event": {
+    "event_id": "",
+    "event_date": "",
+    "description": ""
+  },
+  "as_of_date": "",
+
+  "contexts": [
+    {
+      "context_id": "",
+      "pre_snapshot": "",
+      "post_snapshot": ""
+    }
+  ],
+
+  "divergence": {
+    "divergence_id": "",
+    "file": ""
+  },
+
+  "belief_stress": {
+    "stress_id": "",
+    "file": ""
+  }
+}

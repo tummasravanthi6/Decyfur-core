@@ -1,11 +1,21 @@
-# Python cache
-__pycache__/
-*.pyc
+# Generated data & outputs
+data/derived/
+data/belief_stress/
+data/reasoning_bundles/
+data/reasoning_memory/
+bundles/
 
-# Jupyter
-.ipynb_checkpoints/
+# Raw data (re-ingestable)
+data/raw/
 
-# OS / editor noise
-.DS_Store
-.vscode/
-.idea/
+# Experiments & drafts
+docs/
+proposals/
+core/
+python/
+
+# Local visualization scripts
+src/memory_visualization.py
+src/plot_bundle_inspection.py
+src/post_event_compare.py
+src/validate_bundle.py

@@ -1,0 +1,31 @@
+{
+  "bundle_id": "event_bundle_v0",
+  "version": "v0",
+  "scope": {
+    "description": "Macro liquidity context linked with observed divergence between inflation and unemployment.",
+    "time_basis": "historical",
+    "no_prediction": true
+  },
+  "artifacts": {
+    "context": {
+      "name": "macro_liquidity_context",
+      "path": "data/derived/macro_liquidity_context.csv",
+      "meta": "data/derived/macro_liquidity_context.meta.json"
+    },
+    "divergence": [
+      {
+        "name": "inflation_unemployment_divergence",
+        "path": "data/derived/divergence/inflation_unemployment_divergence.csv"
+      },
+      {
+        "name": "instability_windows",
+        "path": "data/derived/divergence/instability_windows.csv"
+      }
+    ]
+  },
+  "notes": [
+    "This bundle performs no inference or prediction.",
+    "It exists only to link related descriptive artifacts.",
+    "Interpretation is left to the human."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "memory_id": "post_event_snapshot_2022_03_20",
+  "as_of_date": "2022-03-20",
+  "event_id": "sample_event",
+
+  "version": "v0.1",
+
+  "contexts_used": [
+    { "context_id": "inflation" },
+    { "context_id": "macro_liquidity" }
+  ],
+
+  "belief_state": {
+    "summary": "Inflation stress remains elevated with emerging liquidity signals",
+    "confidence_level": "elevated"
+  },
+
+  "stress_indicators": {
+    "overall_level": "high",
+    "components": [
+      {
+        "name": "divergence",
+        "level": "high",
+        "evidence": ["context_metrics.csv"]
+      }
+    ]
+  },
+
+  "assumptions": [
+    {
+      "assumption": "Liquidity tightening transmits slowly",
+      "fragility": "medium"
+    }
+  ],
+
+  "artifacts": [
+    "context_metrics.csv"
+  ],
+
+  "notes": "Snapshot recorded after the event"
+}

@@ -1,0 +1,29 @@
+{
+  "belief_id": "soft_landing_assumption",
+  "as_of_date": "2026-01-12",
+  "contexts_evaluated": [
+    "inflation",
+    "labor"
+  ],
+  "stress_components": [
+    {
+      "component": "cross_context_divergence",
+      "source_context": "inflation_vs_labor",
+      "metric": "divergence",
+      "current_value": 2.878,
+      "historical_percentile": 93.8,
+      "window_active": true
+    }
+  ],
+  "aggregation_summary": {
+    "aggregation_method": "mean_historical_percentile",
+    "component_count": 1,
+    "aggregate_percentile": 93.8
+  },
+  "stress_tier": "low",
+  "limitations": [
+    "Does not predict outcomes",
+    "Does not recommend actions",
+    "Does not assess belief correctness"
+  ]
+}

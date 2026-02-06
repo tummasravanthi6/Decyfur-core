@@ -1,0 +1,41 @@
+{
+  "memory_id": "pre_event_snapshot_2022_03_15",
+  "as_of_date": "2022-03-15",
+  "event_id": "sample_event",
+
+  "version": "v0.1",
+
+  "contexts_used": [
+    { "context_id": "inflation" }
+  ],
+
+  "belief_state": {
+    "summary": "Elevated inflation pressures visible across indicators",
+    "confidence_level": "elevated"
+  },
+
+  "stress_indicators": {
+    "overall_level": "elevated",
+    "components": [
+      {
+        "name": "divergence",
+        "level": "elevated",
+        "evidence": ["divergence.csv"]
+      }
+    ]
+  },
+
+  "assumptions": [
+    {
+      "assumption": "Inflation pressures persist in the near term",
+      "fragility": "medium"
+    }
+  ],
+
+  "artifacts": [
+    "context_metrics.csv",
+    "divergence.csv"
+  ],
+
+  "notes": "Snapshot recorded before the event"
+}

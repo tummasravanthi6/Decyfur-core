@@ -1,0 +1,23 @@
+{
+  "schema_version": "v0",
+  "contexts": [
+    {
+      "context_id": "inflation",
+      "last_date": "2026-01-13T00:00:00+00:00"
+    },
+    {
+      "context_id": "unemployment",
+      "last_date": "2026-01-13T00:00:00+00:00"
+    }
+  ],
+  "event_window": {
+    "start": 13,
+    "end": 13
+  },
+  "metadata": {
+    "version": "v0",
+    "run_time": "2026-01-27T10:16:49.252917+00:00",
+    "integrity_limit": "susceptible_to_selective_freshness"
+  },
+  "generated_at": "2026-01-27T10:16:49.252923+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "context_id": "macro_liquidity",
+  "source": "outputs/macro_context.csv",
+  "metrics": [
+    "rolling_mean",
+    "rolling_std",
+    "deviation_from_median"
+  ],
+  "frequency": "monthly",
+  "time_range": {
+    "start": "1947-01-01T00:00:00",
+    "end": "2025-11-01T00:00:00"
+  },
+  "last_updated": "2026-01-19T10:02:38.676449+00:00",
+  "known_limitations": "Uses rolling window; edge values contain NaNs."
+}

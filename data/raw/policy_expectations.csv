@@ -1,0 +1,3 @@
+date,expected_rate,confidence
+2026-01-01,1.5,0.8
+2026-01-02,1.6,0.75

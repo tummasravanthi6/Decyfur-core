@@ -1,0 +1,29 @@
+{
+  "event_id": "sample_event",
+  "context_changes": {
+    "removed": [],
+    "added": [
+      "macro_liquidity"
+    ]
+  },
+  "overall_stress_change": {
+    "pre": "elevated",
+    "post": "high"
+  },
+  "component_stress_changes": [
+    {
+      "component": "divergence",
+      "pre": "elevated",
+      "post": "high"
+    }
+  ],
+  "assumption_changes": {
+    "held": [],
+    "dropped": [
+      "Inflation pressures persist in the near term"
+    ],
+    "new": [
+      "Liquidity tightening transmits slowly"
+    ]
+  }
+}

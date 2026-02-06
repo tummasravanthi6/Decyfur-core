@@ -1,52 +1,130 @@
-\## Belief Stress Cards
+🧠 Decyfur Core
+
+Decyfur is a decision-intelligence and reasoning core for probabilistic and macro-financial systems.
+
+It does not make predictions, signals, or recommendations.
+
+Instead, Decyfur defines:
+
+What can be said
+
+When it can be said
+
+How confident the system is allowed to be
+
+🚫 What Decyfur Is NOT
+
+❌ Trading system
+
+❌ Prediction engine
+
+❌ ML optimization framework
+
+❌ Signal generator
+
+❌ UI product
+
+Decyfur never tells users what will happen.
+
+✅ What Decyfur IS
+
+Decyfur is the truth and constraint layer that ensures:
+
+Outputs are inspectable
+
+Reasoning is explicit
+
+Confidence is earned, not assumed
+
+Silence is preferred over false certainty
+
+🎯 Core Responsibilities
+
+Decyfur provides:
+
+1. Reasoning Rules
+
+Defines what types of claims are allowed:
+
+Observational
+
+Descriptive
+
+Conditional
+
+2. Trust Boundaries
+
+Determines when outputs must be:
+
+Flagged as unreliable
+
+Withheld entirely
+
+3. Confidence Governance
+
+Controls:
+
+When confidence may be attached
+
+When confidence must be refused
+
+4. Anti-Drift Protection
+
+Prevents future changes from silently turning the system into a prediction engine.
+
+🧩 Architectural Role
+
+Decyfur sits below execution engines:
+
+[ Data ]
+   ↓
+[ DANY / other engines ]
+   ↓
+[ Decyfur Core ]
+   ↓
+[ Structured, governed output ]
 
 
+DANY → executes data pipelines, modeling, and metrics
 
-A Belief Stress Card is a descriptive data artifact that summarizes how much
+Decyfur → decides whether those outputs are allowed to exist
 
-pressure a given belief is under, based on observable historical evidence.
+DANY depends on Decyfur.
+Decyfur does not depend on DANY.
 
+🛡️ Design Principles
 
+Descriptive > Predictive
 
-\### What it is
+Rules > Heuristics
 
-\- A structured snapshot of stress indicators for a belief
+Explicit failure > Silent success
 
-\- Built from cross-context divergence and instability metrics
+Human-inspectable > ML opacity
 
-\- Frozen at a specific date
+Confidence is a liability, not a feature
 
-\- Fully inspectable and reproducible
+📦 What Lives in This Repo
 
+This repository contains governance logic only, including:
 
+Claim and reasoning schemas
 
-\### What it is NOT
+Confidence and trust rule engines
 
-\- It does NOT predict outcomes
+Output validation and gating logic
 
-\- It does NOT recommend actions
+Anti-misuse and anti-drift constraints
 
-\- It does NOT assess belief correctness
+Not included:
 
-\- It does NOT imply future market direction
+❌ Datasets
 
+❌ UI code
 
+❌ Forecasting logic
 
-\### Design Principles
+🔗 Related Projects
+DANY
 
-\- Descriptive, not predictive
-
-\- Rule-based, not statistical inference
-
-\- Transparent aggregation
-
-\- Visualization-first inspection
-
-
-
-Belief Stress Cards exist to surface tension in assumptions,
-
-not to resolve that tension.
-
-
-
+An execution engine that performs EDA, modeling, and prediction only within Decyfur’s rules.

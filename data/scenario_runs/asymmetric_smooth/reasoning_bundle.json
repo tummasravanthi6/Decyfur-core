@@ -1,0 +1,29 @@
+{
+  "schema_version": "v0",
+  "contexts": [
+    {
+      "context_id": "value",
+      "last_date": "321.854"
+    },
+    {
+      "context_id": "rolling_mean_12",
+      "last_date": "nan"
+    },
+    {
+      "context_id": "rolling_std_12",
+      "last_date": "nan"
+    },
+    {
+      "context_id": "rate_of_change",
+      "last_date": "0.0020439747447345"
+    }
+  ],
+  "event_window": {
+    "start": 0,
+    "end": 946
+  },
+  "metadata": {
+    "version": "v0"
+  },
+  "generated_at": "2026-01-26T14:25:20.049753"
+}
